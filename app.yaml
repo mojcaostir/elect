@@ -1,0 +1,11 @@
+runtime: node.js
+api_version: 1
+threadsafe: true
+
+handlers:
+  - url: /
+    static_files: volitve/index.html
+    upload: volitve/index.html
+
+  - url: /
+    static_dir: volitve
