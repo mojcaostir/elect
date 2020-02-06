@@ -4,8 +4,8 @@ threadsafe: true
 
 handlers:
   - url: /
-    static_files: volitve/index.html
-    upload: volitve/index.html
+    static_files: volitve/index.ejs
+    upload: volitve/index.ejs
 
   - url: /
     static_dir: volitve
