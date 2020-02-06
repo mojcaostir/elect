@@ -1,4 +1,4 @@
-import {sight, sights} from "../database/functions";
+import {sights} from "../database/functions";
 
 export async function homepage(req: any, res: any) {
     try {
