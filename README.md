@@ -34,15 +34,12 @@ Add these keys as environment variable
 
 `PORT`: Api server port(default = 3000)
 
-`DB_HOST`: Database Host
-`DB_USER`: Database User
-`DB_PASS`: Database Password
-`DB_NAME`: Database name
-`DB_PORT`: Database Port
-
 `MAIL_HOST`: MailHost
+
 `MAIL_PORT`: Mail port
+
 `MAIL_AUTH_USER`: Mail User
+
 `MAIL_AUTH_PASS`: Mail Authentication Password
 
 ## Getting started:
