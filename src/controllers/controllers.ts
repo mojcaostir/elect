@@ -1,4 +1,3 @@
-import {stranka} from "../database/functions";
 import nodemailer from "nodemailer";
 import {check, validationResult} from "express-validator";
 import {config} from "../config";
@@ -6,8 +5,7 @@ import ejs from "ejs";
 
 export async function index(req: any, res: any) {
     try {
-        const parsedData = await stranka();
-        res.render('index', {parsedData})
+        res.render('index')
     } catch (e) {
         console.log(e)
     }

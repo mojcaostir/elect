@@ -39,29 +39,20 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
     return (mod && mod.__esModule) ? mod : { "default": mod };
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-var functions_1 = require("../database/functions");
 var nodemailer_1 = __importDefault(require("nodemailer"));
 var express_validator_1 = require("express-validator");
 var config_1 = require("../config");
 var ejs_1 = __importDefault(require("ejs"));
 function index(req, res) {
     return __awaiter(this, void 0, void 0, function () {
-        var parsedData, e_1;
         return __generator(this, function (_a) {
-            switch (_a.label) {
-                case 0:
-                    _a.trys.push([0, 2, , 3]);
-                    return [4 /*yield*/, functions_1.stranka()];
-                case 1:
-                    parsedData = _a.sent();
-                    res.render('index', { parsedData: parsedData });
-                    return [3 /*break*/, 3];
-                case 2:
-                    e_1 = _a.sent();
-                    console.log(e_1);
-                    return [3 /*break*/, 3];
-                case 3: return [2 /*return*/];
+            try {
+                res.render('index');
             }
+            catch (e) {
+                console.log(e);
+            }
+            return [2 /*return*/];
         });
     });
 }
