@@ -1,6 +1,3 @@
-
-
-<br />
 <p align="center">
   
   <h2 align="center">VOLITVE - WEB PAGE WITH NODEJS, EXPRESS, TYPESCRIPT, POSTGRESQL, BOOTSTRAP</h2>
