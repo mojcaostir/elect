@@ -41,14 +41,14 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 Object.defineProperty(exports, "__esModule", { value: true });
 var DB_1 = require("../DB");
 var sql_1 = __importDefault(require("../sql"));
-function sights() {
+function stranka() {
     return __awaiter(this, void 0, void 0, function () {
         var e_1;
         return __generator(this, function (_a) {
             switch (_a.label) {
                 case 0:
                     _a.trys.push([0, 2, , 3]);
-                    return [4 /*yield*/, DB_1.DB.any(sql_1.default.select.sights)];
+                    return [4 /*yield*/, DB_1.DB.any(sql_1.default.select.stranka)];
                 case 1: return [2 /*return*/, _a.sent()];
                 case 2:
                     e_1 = _a.sent();
@@ -58,22 +58,4 @@ function sights() {
         });
     });
 }
-exports.sights = sights;
-function sight(id) {
-    return __awaiter(this, void 0, void 0, function () {
-        var e_2;
-        return __generator(this, function (_a) {
-            switch (_a.label) {
-                case 0:
-                    _a.trys.push([0, 2, , 3]);
-                    return [4 /*yield*/, DB_1.DB.one(sql_1.default.select.sight, { id: id })];
-                case 1: return [2 /*return*/, _a.sent()];
-                case 2:
-                    e_2 = _a.sent();
-                    throw e_2;
-                case 3: return [2 /*return*/];
-            }
-        });
-    });
-}
-exports.sight = sight;
+exports.stranka = stranka;

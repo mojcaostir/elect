@@ -4,8 +4,7 @@ var helpers_1 = require("./helpers");
 var SQL = {
     insert: {},
     select: {
-        sights: helpers_1.getQueryFile("sights", "select", "lj"),
-        sight: helpers_1.getQueryFile("sight", "select", "lj")
+        stranka: helpers_1.getQueryFile("stranka", "select", "volitve20"),
     },
     update: {},
 };

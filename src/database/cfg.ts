@@ -1,11 +1,12 @@
 /** Database connection config */
+import {config} from "../config";
 
 const DatabaseOptions: any = {
-    database: process.env.DB_NAME || "greendots",
-    host: process.env.DB_HOST || "localhost",
-    password: process.env.DB_PASS || "postgres",
-    port: process.env.DB_PORT || 5432,
-    user: process.env.DB_USER || "postgres",
+    database: config.database.DB_NAME,
+    host: config.database.DB_HOST,
+    password: config.database.DB_PASS,
+    port: config.database.DB_PORT,
+    user: config.database.DB_USER,
 };
 
 export default DatabaseOptions;

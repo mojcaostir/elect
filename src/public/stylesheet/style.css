@@ -274,7 +274,7 @@ h3.heading {
 
 
 .fixed-light {
-   background-image: url('https://via.placeholder.com/1500x1002');
+   background-image: url('../img/dz.jpg');
    position: fixed;
    height: 100%;
    width: 100%;
@@ -354,10 +354,9 @@ blockquote .svg-inline--fa {
 
 
 .footer {
-   background: url('https://via.placeholder.com/2000x722') no-repeat;
+   background: black no-repeat;
    background-size: cover;
    color: white;
-
 }
 .row.outer {
    background-color: rgba(57, 63, 70, .85);

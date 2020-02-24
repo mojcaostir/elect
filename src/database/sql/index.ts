@@ -4,8 +4,7 @@ const SQL = {
     insert: {
     },
     select: {
-        sights: getQueryFile("sights", "select", "lj"),
-        sight: getQueryFile("sight", "select", "lj")
+        stranka: getQueryFile("stranka", "select", "volitve20"),
     },
     update: {},
 };

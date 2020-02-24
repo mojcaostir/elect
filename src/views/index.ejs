@@ -5,7 +5,7 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 	<meta http-equiv="X-UA-Compatible" content="ie=edge">
 	<title>Koga volit</title>
-	<link rel="shortcut icon" href="../public/img/v20.ico">
+	<link rel="shortcut icon" href="../public/img/volitve2020.ico">
 	<!-- Bootstrap CSS https://getbootstrap.com/docs/4.3/getting-started/introduction/ -->
 	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
 		  integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
@@ -42,7 +42,7 @@
 		<!-- Navigation -->
 		<nav class="navbar navbar-expand-lg fixed-top">
 			<div class="container-fluid">
-				<a href="#home" class="navbar-brand"><img src="../public/img/v20.png" alt=""></a>
+				<a href="#home" class="navbar-brand"><img src="../public/img/volitve2020.png" alt=""></a>
 				<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive">
 					<span class="custom-toggler-icon"><i class="fas fa-bars"></i></span>
 				</button>
@@ -53,10 +53,10 @@
 							<a href="#home" class="nav-link">Domov</a>
 						</li>
 						<li class="nav-item">
-							<a href="#features" class="nav-link">Na kratko</a>
+							<a href="#intro" class="nav-link">Spet volitve</a>
 						</li>
 						<li class="nav-item">
-							<a href="#team" class="nav-link">Stranke</a>
+							<a href="#stranka" class="nav-link">Spoznaj stranke</a>
 						</li>
 					</ul>
 				</div>
@@ -77,23 +77,14 @@
 		<div class="caption text-center text-light text-uppercase">
 			<h1 class="font-weight-bold os-animation" data-animation="fadeInUp" data-delay=".6s"><span class="text-nuno">Koga boš pa ti volil?</span></h1>
 			<h3 class="os-animation" data-animation="fadeInUp" data-delay=".8s"><span>Parlamentarne Volitve 2020</span></h3><br>
-			<a href="#features" class="btn btn-nuno-main btn-lg rounded-0 os-animation" data-animation="fadeInUp" data-delay="1s"><span class="text-nuno-btn">Izberi stranko</span></a>
+			<a href="#stranka" class="btn btn-nuno-main btn-lg rounded-0 os-animation" data-animation="fadeInUp" data-delay="1s"><span class="text-nuno-btn">Izberi stranko</span></a>
 
 		</div>
 
-
-		<div class="col-sm-12">
-			<!-- we have an array! Called parsedData -->
-			<% parsedData.forEach((sight)=>{ %>
-				<li>
-					<a href="/sight/<%= sight.id %>"><%= sight.name %></a>
-				</li>
-			<% })%>
-		</div>
 		<!-- End Landing Page Caption -->
 
 		<!-- Start Bouncing Down Arrow -->
-		<a href="#features" class="down-arrow text-center">
+		<a href="#intro" class="down-arrow text-center">
 			<div class="arrow d-none d-md-block">
 				<i class="fas fa-angle-down"></i>
 			</div>
@@ -104,8 +95,8 @@
 	<!-- End Home Section -->
 
 
-	<!-- Start Features Section -->
-	<div id="features" class="offset">
+	<!-- Start Intro Section -->
+	<div id="intro" class="offset">
 
 		<!-- Start Theme Heading -->
 		<div class="row text-center py-4 os-animation justify-content-center" data-animation="fadeInUp">
@@ -113,7 +104,7 @@
 				<h1>Spet volitve? </h1>
 				<p class="lead">Ja, že spet. Premier Marjan Šarec je odstopil, saj z manjšinsko koalicijo ni imel večine v parlamentu.</p>
 				<!-- <a href="#contact" class="btn btn-secondary btn-sm">Request A Quote</a>-->
-				<a href="#team" class="btn btn-nuno btn-sm">Stranke</a>
+				<a href="#stranka" class="btn btn-nuno btn-sm">Izberi stranko</a>
 			</div>
 		</div>
 		<!-- End Theme Heading -->
@@ -132,9 +123,9 @@
 					<div class="col-sm-6 col-md-4 os-animation" data-animation="fadeInLeft">
 						<div class="feature px-2">
 							<span class="fa-stack fa-2x">
-								<i class="fas fa-users fa-stack-2x"></i>
+								<i class="fas fa-vote-yea"></i>
 							</span>
-							<h3>To je tvoja pravica</h3>
+							<h3>Ker je to tvoja tvoja pravica</h3>
 							<p class="lead">Volitve niso samoumevne. Še danes so na svetu države, kjer nimajo vsi ljudje
 								<a href="https://www.theguardian.com/world/2013/may/04/pakistan-women-right-to-vote">pravice volit.</a> </p>
 						</div>
@@ -143,47 +134,69 @@
 					<div class="col-sm-6 col-md-4 os-animation" data-animation="fadeInUp">
 						<div class="feature px-2">
 							<span class="fa-stack fa-2x">
-								<i class="fas fa-users fa-stack-2x"></i>
-
+								<i class="fas fa-balance-scale-left"></i>
 							</span>
 							<h3>Ker vsak glas šteje</h3>
 							<p class="lead">Dobesedno. Amerika je doživljala pravo dramo leta 2000, ko je v eni najtesnejših
 								predsedniških bitk zmagal <a href="https://en.wikipedia.org/wiki/2000_United_States_presidential_election">Georg W. Bush.</a>
-								Tudi na slovenskih lokalnih volitvah leta 2018 so bili rezultati volitev v Kopru
-								<a href="https://www.rtvslo.si/radiokoper/prispevki/novice/video-v-kopru-zmagal-ales-brzan-za-sedem-7-glasov/473661">zelo tesni.</a> </p>
+								<!-- Tudi na slovenskih lokalnih volitvah leta 2018 so bili rezultati volitev v Kopru
+								<a href="https://www.rtvslo.si/radiokoper/prispevki/novice/video-v-kopru-zmagal-ales-brzan-za-sedem-7-glasov/473661">zelo tesni.</a> -->
+							</p>
 						</div>
 					</div>
 
 					<div class="col-sm-6 col-md-4 os-animation" data-animation="fadeInRight">
 						<div class="feature px-2">
 							<span class="fa-stack fa-2x">
-								<i class="fas fa-users fa-stack-2x"></i>
+								<i class="fas fa-person-booth"></i>
 							</span>
-							<h3>Sam odločaj o svoji usodi</h3>
+							<h3>Ker sam odločaš o svoji usodi</h3>
 							<p class="lead">Volitve niso samo izbira stranke ampak izbira programa, ki bo vplivala na tvoje življenje.
-							Kdo bo zastopal tvoje interese, če sam ne boš izbral ljudi?</p>
+							Sam odloči kdo bo sprejemal odločitve o temah, ki so zate pomembne.</p>
 						</div>
 					</div>
 
 					<div class="col-sm-6 col-md-4 os-animation" data-animation="fadeInLeft">
 						<div class="feature px-2">
 							<span class="fa-stack fa-2x">
-								<i class="fas fa-users fa-stack-2x"></i>
+								<i class="fas fa-user-check"></i>
 							</span>
-							<h3>Hitro in enostavno</h3>
-							<p class="lead">Za volitve potrebuješ le osebni dokument. Voliš lahko v svojem domačem kraju
-							lahko pa izbereš tudi kakšno <a href ="https://www.dvk-rs.si/index.php/si/kje-in-kako-volim">drugo možnost.</a> </p>
+							<h3>Ker si človek akcije</h3>
+							<p class="lead">Bodi oseba, ki aktivno deluje v družbi in se ne le pritožuje.</p>
 						</div>
 					</div>
+
+					<div class="col-sm-6 col-md-4 os-animation" data-animation="fadeInLeft">
+						<div class="feature px-2">
+							<span class="fa-stack fa-2x">
+								<i class="fas fa-hands-helping"></i>
+							</span>
+							<h3>Ker pomagaš drugim</h3>
+							<p class="lead">S svojim glasom pomagaš tistim, ki rabijo tvoj glas. Veliko skupin ljudi je,
+							ki so še vedno neslišani.</p>
+						</div>
+					</div>
+
+					<div class="col-sm-6 col-md-4 os-animation" data-animation="fadeInLeft">
+						<div class="feature px-2">
+							<span class="fa-stack fa-2x">
+								<i class="fas fa-bolt"></i>
+							</span>
+							<h3>Ker je hitro in enostavno</h3>
+							<p class="lead">Za volitve potrebuješ le osebni dokument. Voliš lahko v svojem domačem kraju
+								lahko pa izbereš tudi kakšno <a href ="https://www.dvk-rs.si/index.php/si/kje-in-kako-volim">drugo možnost.</a> </p>
+						</div>
+					</div>
+
 				</div> <!-- End Row -->
 			</div> <!-- End Container-->
 
 		</div> <!-- End Jumbotron -->
 	</div>
-	<!-- End of Features Section -->
+	<!-- End of Intro Section -->
 
-	<!-- Start Team Section -->
-	<div id="team" class="offset">
+	<!-- Start Stranka Section -->
+	<div id="stranka" class="offset">
 
 		<!-- Start Fixed BG IMG Light -->
 		<div class="fixed">
@@ -200,11 +213,13 @@
 						<div id="team-carousel" class="owl-carousel owl-theme">
 
 							<div class="card">
-								<img src="https://via.placeholder.com/761x602" alt="" class="card-img-top rounded-0">
+								<img src="../public/img/stranke/levica.png" alt="" class="card-img-top rounded-0">
 								<div class="card-body">
-									<h4 class="font-weight-bold">John Lee</h4>
-									<h5 class="text-nuno">CEO</h5>
-									<p class="border-top border-bottom py-3 my-3">John is an entrepreneur with almost 20 years of experience.<br>fslmsk<br>xkfxjdo</p>
+									<h5 class="text-nuno"><%= parsedData[0].ime %></h5>
+									<p class="border-top border-bottom py-3 my-3">
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
 									<ul class="social">
 										<li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
 										<li><a href="#"><i class="fab fa-twitter"></i></a></li>
@@ -215,11 +230,13 @@
 							</div> <!-- End Card -->
 
 							<div class="card">
-								<img src="https://via.placeholder.com/761x602" alt="" class="card-img-top rounded-0">
+								<img src="../public/img/stranke/lms.png" alt="" class="card-img-top rounded-0">
 								<div class="card-body">
-									<h4 class="font-weight-bold">Jessica Miller</h4>
-									<h5 class="text-nuno">President</h5>
-									<p class="border-top border-bottom py-3 my-3">Jessica has over 10 years of experience in a technology role.</p>
+									<h5 class="text-nuno"><%= parsedData[1].ime %></h5>
+									<p class="border-top border-bottom py-3 my-3">
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
 									<ul class="social">
 										<li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
 										<li><a href="#"><i class="fab fa-twitter"></i></a></li>
@@ -230,11 +247,13 @@
 							</div> <!-- End Card -->
 
 							<div class="card">
-								<img src="https://via.placeholder.com/761x602" alt="" class="card-img-top rounded-0">
+								<img src="../public/img/stranke/smc.png" alt="" class="card-img-top rounded-0">
 								<div class="card-body">
-									<h4 class="font-weight-bold">Charles Davis</h4>
-									<h5 class="text-nuno">Vice President</h5>
-									<p class="border-top border-bottom py-3 my-3">Charles went to business school and worked his way up the ladder.</p>
+									<h5 class="text-nuno"><%= parsedData[2].ime %></h5>
+									<p class="border-top border-bottom py-3 my-3">
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
 									<ul class="social">
 										<li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
 										<li><a href="#"><i class="fab fa-twitter"></i></a></li>
@@ -245,11 +264,13 @@
 							</div> <!-- End Card -->
 
 							<div class="card">
-								<img src="https://via.placeholder.com/761x602" alt="" class="card-img-top rounded-0">
+								<img src="../public/img/stranke/sd.jpg" alt="" class="card-img-top rounded-0">
 								<div class="card-body">
-									<h4 class="font-weight-bold">Cindy Wilson</h4>
-									<h5 class="text-nuno">CFO</h5>
-									<p class="border-top border-bottom py-3 my-3">Cindy has an established financial operations background.</p>
+									<h5 class="text-nuno"><%= parsedData[3].ime %></h5>
+									<p class="border-top border-bottom py-3 my-3">
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
 									<ul class="social">
 										<li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
 										<li><a href="#"><i class="fab fa-twitter"></i></a></li>
@@ -259,7 +280,43 @@
 								</div>
 							</div> <!-- End Card -->
 
-						</div> <!-- End Team Carousel -->
+							<div class="card">
+								<img src="../public/img/stranke/sds.png" alt="" class="card-img-top rounded-0">
+								<div class="card-body">
+									<h5 class="text-nuno"><%= parsedData[4].ime %></h5>
+									<p class="border-top border-bottom py-3 my-3">
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+									<ul class="social">
+										<li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+										<li><a href="#"><i class="fab fa-twitter"></i></a></li>
+										<li><a href="#"><i class="fab fa-instagram"></i></a></li>
+										<li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+									</ul>
+								</div>
+							</div> <!-- End Card -->
+
+							<div class="card">
+								<img src="../public/img/stranke/nsi.png" alt="" class="card-img-top rounded-0">
+								<div class="card-body">
+									<h5 class="text-nuno"><%= parsedData[5].ime %></h5>
+									<p class="border-top border-bottom py-3 my-3">
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>
+										Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+									<ul class="social">
+										<li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+										<li><a href="#"><i class="fab fa-twitter"></i></a></li>
+										<li><a href="#"><i class="fab fa-instagram"></i></a></li>
+										<li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+									</ul>
+								</div>
+							</div> <!-- End Card -->
+
+
+
+						</div> <!-- End Stranka Carousel -->
 					</div> <!-- End Animation -->
 				</div><!-- End Container -->
 
@@ -272,7 +329,7 @@
 		<!-- End Fixed BG IMG Light -->
 
 	</div>
-	<!-- End Team Section -->
+	<!-- End Stranka Section -->
 
 	<!-- Start Contact Section -->
 	<div id="contact" class="offset">
@@ -284,12 +341,9 @@
 					<div class="row py-3">
 
 						<div class="col-md-5 px-0 pr-md-3">
-							<img src="../public/img/v20.png" alt="">
-							<p>To stran je naredil en norc, ki bi si želel, da bi šlo več ljudi volit.</p>
-							<strong>Lokacija</strong>
-							<p>Podalpska dežela<br>Kjer sije sonce</p>
-							<strong>informacije</strong>
-							<p>(888) 888-8888<br>norc@v20.com</p>
+							<img src="../public/img/volitve2020.png" alt="">
+							<p>Ta stran je narejena zate. <br> Veseli bomo, če jo boš delil s svojimi prijatelji.</p>
+							<p>Vsa vprašanja, predloge, komentarje<br>  z veseljem preberemo in v najkrajšem možnem času odgovorimo.</p>
 							<ul class="social pt-3">
 								<li><a href=""><i class="fab fa-facebook-square"></i></a></li>
 								<li><a href=""><i class="fab fa-twitter-square"></i></a></li>
@@ -302,7 +356,7 @@
 						<div class="col-md-7 px-0 pl-md-3">
 							<h3>Kontaktiraj me</h3>
 
-							<form action="../contact/contact.php" method="POST" id="contact-form">
+							<form action="/" method="POST">
 
 								<div class="messages"></div>
 								<div class="controls">
@@ -316,7 +370,7 @@
 									</div>
 
 									<div class="form-group">
-										<label for="form_message"></label><textarea name="message" id="form_message" rows="4" class="form-control" required="required" placeholder="Napiši mi sporočilo."></textarea>
+										<label for="form_message"></label><textarea name="message" id="form_message" rows="4" class="form-control" required="required" placeholder="Napiši nam sporočilo."></textarea>
 									</div>
 
 									<input type="submit" class="btn btn-outline-light btn-sm" value="Pošlji sporočilo">

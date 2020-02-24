@@ -35,16 +35,23 @@ var __generator = (this && this.__generator) || function (thisArg, body) {
         if (op[0] & 5) throw op[1]; return { value: op[0] ? op[1] : void 0, done: true };
     }
 };
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
 Object.defineProperty(exports, "__esModule", { value: true });
 var functions_1 = require("../database/functions");
-function homepage(req, res) {
+var nodemailer_1 = __importDefault(require("nodemailer"));
+var express_validator_1 = require("express-validator");
+var config_1 = require("../config");
+var ejs_1 = __importDefault(require("ejs"));
+function index(req, res) {
     return __awaiter(this, void 0, void 0, function () {
         var parsedData, e_1;
         return __generator(this, function (_a) {
             switch (_a.label) {
                 case 0:
                     _a.trys.push([0, 2, , 3]);
-                    return [4 /*yield*/, functions_1.sights()];
+                    return [4 /*yield*/, functions_1.stranka()];
                 case 1:
                     parsedData = _a.sent();
                     res.render('index', { parsedData: parsedData });
@@ -58,4 +65,70 @@ function homepage(req, res) {
         });
     });
 }
-exports.homepage = homepage;
+exports.index = index;
+function thankYou(req, res) {
+    return __awaiter(this, void 0, void 0, function () {
+        return __generator(this, function (_a) {
+            try {
+                res.render('thankYou');
+            }
+            catch (e) {
+                console.log(e);
+            }
+            return [2 /*return*/];
+        });
+    });
+}
+exports.thankYou = thankYou;
+function sendMail(req, res) {
+    return __awaiter(this, void 0, void 0, function () {
+        var errors, transporter, mail;
+        return __generator(this, function (_a) {
+            try {
+                express_validator_1.check('name')
+                    .isLength({ min: 1 })
+                    .withMessage('Please enter a name');
+                express_validator_1.check('email')
+                    .isEmail()
+                    .withMessage('Please enter an email');
+                console.log(req);
+                errors = express_validator_1.validationResult(req);
+                if (errors.isEmpty()) {
+                    transporter = nodemailer_1.default.createTransport({
+                        host: config_1.config.mail.MAIL_HOST,
+                        port: config_1.config.mail.MAIL_PORT,
+                        secure: true,
+                        auth: {
+                            user: config_1.config.mail.MAIL_AUTH_USER,
+                            pass: config_1.config.mail.MAIL_AUTH_PASS
+                        }
+                    });
+                    mail = { email: req.body.email, message: req.body.message };
+                    transporter.sendMail({
+                        from: req.body.email,
+                        to: config_1.config.mail.MAIL_AUTH_USER,
+                        subject: "Sporočilo uporabnika " + req.body.name,
+                        text: req.body.message,
+                        html: ejs_1.default.render('<%= mail.email%> <br><br> <%= mail.message%> ', { mail: mail }) // html body
+                    }).then(function () { res.redirect('/thankYou'); })
+                        .catch(function (err) {
+                        console.log(err);
+                        res.send('Uf, nekaj je šlo narobe.');
+                    });
+                }
+                else {
+                    res.render('form', {
+                        title: 'Registration form',
+                        errors: errors.array(),
+                        data: req.body,
+                    });
+                }
+            }
+            catch (e) {
+                console.log(e);
+            }
+            return [2 /*return*/];
+        });
+    });
+}
+exports.sendMail = sendMail;

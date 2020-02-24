@@ -1,7 +1,9 @@
 import {Router} from 'express';
-import {homepage} from "../controllers/controllers";
+import {index, sendMail, thankYou} from "../controllers/controllers";
 const router = Router();
 
-router.get('/', homepage);
+router.get('/', index);
+router.post('/', sendMail);
+router.get('/thankYou', thankYou);
 
 export default router;

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns:svg="http://www.w3.org/2000/svg"
+xmlns="http://www.w3.org/2000/svg" version="1.1"
+width="360" height="185">
+<!-- Created with the Wikimedia parliament diagram creator (http://tools.wmflabs.org/parliamentdiagram/parliamentinputform.html) -->
+<g>
+<text x="175" y="175" style="font-size:36px;font-weight:bold;text-align:center;text-anchor:middle;font-family:Sans-serif">90</text>
+  <g style="fill:#FFFF00; stroke:none" id="Party1">
+    <circle cx="15.19" cy="172.01" r="8.00"/>
+    <circle cx="35.22" cy="172.01" r="8.00"/>
+    <circle cx="55.26" cy="172.01" r="8.00"/>
+    <circle cx="75.30" cy="172.02" r="8.00"/>
+    <circle cx="95.38" cy="172.02" r="8.00"/>
+    <circle cx="17.69" cy="150.32" r="8.00"/>
+    <circle cx="38.09" cy="150.24" r="8.00"/>
+    <circle cx="58.62" cy="150.14" r="8.00"/>
+    <circle cx="79.37" cy="150.01" r="8.00"/>
+    <circle cx="23.03" cy="129.16" r="8.00"/>
+    <circle cx="44.21" cy="129.15" r="8.00"/>
+    <circle cx="100.52" cy="149.86" r="8.00"/>
+    <circle cx="65.79" cy="129.20" r="8.00"/>
+    <circle cx="31.11" cy="108.89" r="8.00"/>
+    <circle cx="88.01" cy="129.37" r="8.00"/>
+    <circle cx="53.44" cy="109.23" r="8.00"/>
+    <circle cx="41.80" cy="89.86" r="8.00"/>
+    <circle cx="76.54" cy="109.86" r="8.00"/>
+    <circle cx="111.37" cy="129.85" r="8.00"/>
+    <circle cx="65.58" cy="90.94" r="8.00"/>
+    <circle cx="54.91" cy="72.40" r="8.00"/>
+    <circle cx="100.83" cy="111.03" r="8.00"/>
+    <circle cx="90.53" cy="92.71" r="8.00"/>
+    <circle cx="80.34" cy="74.68" r="8.00"/>
+    <circle cx="70.20" cy="56.83" r="8.00"/>
+  </g>
+  <g style="fill:#008DD4; stroke:none" id="Party2">
+    <circle cx="127.13" cy="113.44" r="8.00"/>
+    <circle cx="117.25" cy="95.82" r="8.00"/>
+    <circle cx="107.32" cy="78.30" r="8.00"/>
+    <circle cx="97.38" cy="60.84" r="8.00"/>
+    <circle cx="87.42" cy="43.42" r="8.00"/>
+    <circle cx="106.26" cy="32.40" r="8.00"/>
+    <circle cx="116.32" cy="49.73" r="8.00"/>
+    <circle cx="126.40" cy="67.08" r="8.00"/>
+    <circle cx="136.51" cy="84.43" r="8.00"/>
+    <circle cx="146.68" cy="101.80" r="8.00"/>
+    <circle cx="126.39" cy="23.95" r="8.00"/>
+    <circle cx="136.72" cy="41.61" r="8.00"/>
+    <circle cx="147.15" cy="59.39" r="8.00"/>
+  </g>
+  <g style="fill:#D10700; stroke:none" id="Party3">
+    <circle cx="157.75" cy="77.38" r="8.00"/>
+    <circle cx="147.45" cy="18.24" r="8.00"/>
+    <circle cx="158.11" cy="36.66" r="8.00"/>
+    <circle cx="168.62" cy="95.76" r="8.00"/>
+    <circle cx="168.93" cy="55.49" r="8.00"/>
+    <circle cx="169.09" cy="15.36" r="8.00"/>
+    <circle cx="180.00" cy="35.00" r="8.00"/>
+    <circle cx="180.00" cy="75.00" r="8.00"/>
+    <circle cx="190.91" cy="15.36" r="8.00"/>
+    <circle cx="191.07" cy="55.49" r="8.00"/>
+  </g>
+  <g style="fill:#1100AD; stroke:none" id="Party4">
+    <circle cx="191.38" cy="95.76" r="8.00"/>
+    <circle cx="201.89" cy="36.66" r="8.00"/>
+    <circle cx="212.55" cy="18.24" r="8.00"/>
+    <circle cx="202.25" cy="77.38" r="8.00"/>
+    <circle cx="212.85" cy="59.39" r="8.00"/>
+    <circle cx="223.28" cy="41.61" r="8.00"/>
+    <circle cx="233.61" cy="23.95" r="8.00"/>
+    <circle cx="213.32" cy="101.80" r="8.00"/>
+    <circle cx="223.49" cy="84.43" r="8.00"/>
+    <circle cx="233.60" cy="67.08" r="8.00"/>
+  </g>
+  <g style="fill:#FF1100; stroke:none" id="Party5">
+    <circle cx="243.68" cy="49.73" r="8.00"/>
+    <circle cx="253.74" cy="32.40" r="8.00"/>
+    <circle cx="272.58" cy="43.42" r="8.00"/>
+    <circle cx="262.62" cy="60.84" r="8.00"/>
+    <circle cx="252.68" cy="78.30" r="8.00"/>
+    <circle cx="242.75" cy="95.82" r="8.00"/>
+    <circle cx="232.87" cy="113.44" r="8.00"/>
+    <circle cx="289.80" cy="56.83" r="8.00"/>
+    <circle cx="279.66" cy="74.68" r="8.00"/>
+  </g>
+  <g style="fill:#00B6E3; stroke:none" id="Party6">
+    <circle cx="269.47" cy="92.71" r="8.00"/>
+    <circle cx="259.17" cy="111.03" r="8.00"/>
+    <circle cx="305.09" cy="72.40" r="8.00"/>
+    <circle cx="294.42" cy="90.94" r="8.00"/>
+    <circle cx="248.63" cy="129.85" r="8.00"/>
+    <circle cx="283.46" cy="109.86" r="8.00"/>
+    <circle cx="318.20" cy="89.86" r="8.00"/>
+  </g>
+  <g style="fill:#0071C8; stroke:none" id="Party7">
+    <circle cx="306.56" cy="109.23" r="8.00"/>
+    <circle cx="271.99" cy="129.37" r="8.00"/>
+    <circle cx="328.89" cy="108.89" r="8.00"/>
+    <circle cx="294.21" cy="129.20" r="8.00"/>
+    <circle cx="259.48" cy="149.86" r="8.00"/>
+  </g>
+  <g style="fill:#2CA300; stroke:none" id="Party8">
+    <circle cx="315.79" cy="129.15" r="8.00"/>
+    <circle cx="336.97" cy="129.16" r="8.00"/>
+    <circle cx="280.63" cy="150.01" r="8.00"/>
+    <circle cx="301.38" cy="150.14" r="8.00"/>
+    <circle cx="321.91" cy="150.24" r="8.00"/>
+  </g>
+  <g style="fill:#EBE300; stroke:none" id="Party9">
+    <circle cx="342.31" cy="150.32" r="8.00"/>
+    <circle cx="264.62" cy="172.02" r="8.00"/>
+    <circle cx="284.70" cy="172.02" r="8.00"/>
+    <circle cx="304.74" cy="172.01" r="8.00"/>
+  </g>
+  <g style="fill:#968D93; stroke:none" id="Party10">
+    <circle cx="324.78" cy="172.01" r="8.00"/>
+    <circle cx="344.81" cy="172.01" r="8.00"/>
+  </g>
+</g>
+</svg>

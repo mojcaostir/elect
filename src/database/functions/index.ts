@@ -1,24 +1,16 @@
 import {DB} from "../DB";
 import SQL from "../sql";
 
-interface ISight {
-    id: number;
-    name: string;
-    description: string;
-    dots: number;
+interface IStranka {
+    stranka_id: number;
+    ime: string;
+    kratica: string;
+    opis: string;
 }
 
-export async function sights(): Promise<ISight[]> {
+export async function stranka(): Promise<IStranka[]> {
     try {
-        return await DB.any(SQL.select.sights);
-    } catch (e) {
-        throw e;
-    }
-}
-
-export async function sight(id: number): Promise<ISight> {
-    try {
-        return await DB.one(SQL.select.sight, {id});
+        return await DB.any(SQL.select.stranka);
     } catch (e) {
         throw e;
     }
