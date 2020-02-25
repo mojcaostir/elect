@@ -33,16 +33,6 @@ Add these keys as environment variable
 
 `PORT`: Api server port(default = 3000)
 
-`DB_HOST`: Database Host
-
-`DB_PORT`: Database Port
-
-`DB_NAME`: Database Name
-
-`DB_PASS`: Database Password
-
-`DB_USER`: Database User
-
 `MAIL_HOST`: MailHost
 
 `MAIL_PORT`: Mail port
@@ -52,8 +42,6 @@ Add these keys as environment variable
 `MAIL_AUTH_PASS`: Mail Authentication Password
 
 ## Getting started:
-
-#### Local
 
 ##### Run
     npm start  
