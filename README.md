@@ -1,37 +1,10 @@
-<p align="center">
-  
-  <h2 align="center">VOLITVE - WEB PAGE WITH NODEJS, EXPRESS, TYPESCRIPT, BOOTSTRAP</h2>
+# VOLITVE - WEB PAGE WITH NODEJS, EXPRESS, TYPESCRIPT, BOOTSTRAP
 
-  <p align="center">
-    My first nodejs web page with express server, bootstrap, mostly written in typescript and run in nodejs runtime environment.
-  </p>
-</p>
+## Environment Variables:
 
+Add these keys as environment variables:
 
-## Table of Contents
-
-* [About the Project](#about-the-project)
-  * [Built With](#built-with)
-* [Getting Started](#getting-started)
-  * [Enviroment Variables](enviroment-variables)
-  * [Local](#local)
-    * [Run](#run)
-
-## About The Project
-
-This is my first home project where I implement full- stack technologies. Since I am a backend developer, I borrowed bootstrap code from Udemy project: Learn Bootstrap 4 By Creating An Advanced Bootstrap Theme. 
-
-### Built With
-This section list major frameworks/techonogies that this project is using.
-* [Express](https://expressjs.com/)
-* [Typescript](https://www.typescriptlang.org/docs/home.html)
-* [Bootstrap](https://getbootstrap.com/)
-
-## Enviroment Variables:
-
-Add these keys as environment variable
-
-`PORT`: Api server port(default = 3000)
+`PORT`: Api server port (default = 3000)
 
 `MAIL_HOST`: MailHost
 
@@ -41,7 +14,5 @@ Add these keys as environment variable
 
 `MAIL_AUTH_PASS`: Mail Authentication Password
 
-## Getting started:
-
-##### Run
+## Run
     npm start  
