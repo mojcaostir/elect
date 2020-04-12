@@ -1,6 +1,6 @@
 export const config = {
     app: {
-        PORT: process.env.PORT
+        PORT: Number(process.env.PORT)
     },
     mail: {
         MAIL_HOST: process.env.MAIL_HOST,
