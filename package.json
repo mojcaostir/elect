@@ -19,7 +19,7 @@
     "express": "^4.17.1",
     "express-validator": "^6.4.0",
     "helmet": "^3.21.2",
-    "nodemailer": "^6.4.2",
+    "nodemailer": "^7.0.11",
     "pg-promise": "^10.4.2",
     "ts-node": "^8.6.2",
     "typescript": "^3.7.5"
